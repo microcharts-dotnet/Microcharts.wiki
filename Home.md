@@ -1,6 +1,6 @@
 ## Install NuGet Package
 
-Install either ```Microcharts``` or ```Microcharts.Forms``` depending on if you're working on a Xamarin.Form project or not.
+Install either ```Microcharts``` or ```Microcharts.Forms``` depending on if you're working on a Xamarin.Forms project or not.
 
 ## Setup Data Entires
 

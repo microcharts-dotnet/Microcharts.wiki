@@ -1,5 +1,4 @@
   * [Home](Home)
-  * [QuickStart](QuickStart)
   * [Charts](Charts)
     * [Bar Chart](BarChart)
     * [Donut Chart](DonutChart)

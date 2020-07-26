@@ -1,6 +1,6 @@
 # Charts
 
-Microcharts has a handful of choice to choose from:
+Microcharts has a handful of charts to choose from:
 
 - [Bar Chart](BarChart)
 - [Donut Chart](DonutChart)

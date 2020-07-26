@@ -1,6 +1,6 @@
 # BarChart
 
-![Bar Chart](https://github.com/dotnet-ad/Microcharts/blob/main/Documentation/images/Bar.png)
+![Bar Chart](images/Bar.png)
 
 ## Usage
 

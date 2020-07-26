@@ -4,7 +4,7 @@
     * [Donut Chart](DonutChart)
     * [Line Chart](LineChart)
     * [Pie Chart](PieChart)
-    * [Point Chart](PieChart)
+    * [Point Chart](PointChart)
     * [Radar Chart](RadarChart)
     * [Radial Gauge Chart](RadialGaugeChart)
   * [Contributing](Contributing)

@@ -1,5 +1,3 @@
-# Bar Chart
-
 ![Bar Chart](images/Bar.png)
 
 ## Usage
